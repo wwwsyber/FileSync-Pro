@@ -7,6 +7,22 @@
 
 ---
 
+## 📌 Background / 背景
+
+This tool was built to solve a real pain point in AI-assisted development workflows: keeping an **AI working directory** (where the AI generates and iterates on code) in sync with a **separate runtime/test directory** (where the code is actually executed and validated).
+
+The two directories must stay isolated — the AI workspace may contain scratch files, prompts, logs, or experimental artifacts that should never leak into the test environment, while the test environment may hold runtime data, configs, or build outputs that shouldn't pollute the AI workspace. Manually copying files back and forth is error-prone and tedious.
+
+FileSync Pro fills this gap: it visually shows exactly what differs between the two folders, lets you review changes via a side-by-side diff, and selectively syncs only the files you choose — in either direction, or as a one-way mirror. No more blind `cp -r` or accidental overwrites.
+
+本工具诞生于 AI 辅助开发工作流中的一个真实痛点：如何让 **AI 工作目录**（AI 生成和迭代代码的地方）与 **独立的运行/测试目录**（代码实际执行和验证的地方）保持同步。
+
+两个目录必须保持隔离 —— AI 工作区可能包含草稿文件、提示词、日志或实验性产物，这些不应泄漏到测试环境中；而测试环境可能持有运行时数据、配置或构建产物，也不应污染 AI 工作区。手动来回拷贝文件既容易出错又枯燥乏味。
+
+FileSync Pro 正是为此而生：它直观展示两个文件夹之间的差异，通过并排差异视图让你审阅改动，并按你选择的方向（左→右、右→左或单向镜像）选择性同步指定的文件。告别盲目的 `cp -r` 和意外的覆盖。
+
+---
+
 ## ✨ Features / 功能特性
 
 - 📂 **Folder Comparison / 文件夹对比** — Recursively scans two directories and identifies same, different, left-only, and right-only files via MD5 hashing.
